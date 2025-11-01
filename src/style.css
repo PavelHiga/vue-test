@@ -1,0 +1,48 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  margin: 0.5em 0;
+  color: #2c3e50;
+  font-weight: 700;
+}
+
+button {
+  border-radius: 12px;
+  border: none;
+  padding: 0.8em 2em;
+  font-size: 1em;
+  font-weight: 600;
+  font-family: inherit;
+  background: #667eea;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+button:hover {
+  background: #5568d3;
+}
+button:active {
+  background: #4457c1;
+}
+button:focus,
+button:focus-visible {
+  outline: 2px solid #667eea;
+  outline-offset: 2px;
+}
+
+#app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
