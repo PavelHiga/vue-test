@@ -1,5 +1,61 @@
-# Vue 3 + TypeScript + Vite
+# HTML Page Generator
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Веб-приложение для создания HTML страниц через фронтенд интерфейс. Позволяет создать и скачать готовый HTML файл с указанными параметрами.
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+## 🚀 Технологии
+
+- **Vue 3** - фреймворк для создания пользовательского интерфейса
+- **TypeScript** - типизированный JavaScript для повышения надежности кода
+- **Vite** - быстрый сборщик и dev-сервер
+- **Composition API** - современный API Vue 3 с использованием `<script setup>`
+
+## ✨ Функционал
+
+Приложение позволяет:
+
+1. **Задать метаданные страницы:**
+   - `title` - заголовок HTML страницы (через input)
+   - `description` - описание страницы для meta тега (через input)
+
+2. **Задать содержимое страницы:**
+   - `h1` - заголовок первого уровня (через textarea)
+   - `p` - параграф текста (через textarea)
+
+3. **Скачать готовый HTML файл:**
+   - По нажатию кнопки "Скачать html" генерируется и скачивается файл `page.html`
+
+## 📦 Установка и запуск
+
+### Предварительные требования
+
+- Node.js (рекомендуется версия 18 или выше)
+- npm или yarn
+
+### Установка зависимостей
+
+```bash
+npm install
+```
+
+### Запуск в режиме разработки
+
+```bash
+npm run dev
+```
+
+Приложение будет доступно по адресу `http://localhost:5173`
+
+### Сборка для продакшена
+
+```bash
+npm run build
+```
+
+Собранные файлы будут находиться в директории `dist/`
+
+### Предпросмотр продакшен сборки
+
+```bash
+npm run preview
+```
+
